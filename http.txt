@@ -34,8 +34,6 @@ http://tracker.dler.org:6969/announce
 
 http://tracker.edkj.club:6969/announce
 
-http://tracker.internetwarriors.net:1337/announce
-
 http://tracker.mywaifu.best:6969/announce
 
 http://tracker.okade.pro:1337/announce
@@ -89,6 +87,8 @@ https://tracker.aburaya.live:443/announce
 https://tracker.augrains.com:443/announce
 
 https://tracker.foreverpirates.co:443/announce
+
+https://tracker.jdx3.org:443/announce
 
 https://tracker.kuroy.me:443/announce
 

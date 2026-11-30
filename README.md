@@ -28,7 +28,7 @@ _You can judge whether there is a problem with the BT configuration and network 
 
 ****
 
-### Updated: 2026-11-29
+### Updated: 2026-11-30
 
 - **BEST Tracker list:** (77 trackers)  
  _**https://cf.trackerslist.com/best.txt**_  
