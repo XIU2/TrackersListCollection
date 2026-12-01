@@ -12,6 +12,8 @@ http://tracker.dhitechnical.com:6969/announce
 
 http://tracker.dler.com:6969/announce
 
+http://tracker.dler.org:6969/announce
+
 http://tracker.internetwarriors.net:1337/announce
 
 http://tracker.mywaifu.best:6969/announce
@@ -32,6 +34,8 @@ https://t.213891.xyz:443/announce
 
 https://tr.abiir.top:443/announce
 
+https://tr.abir.ga:443/announce
+
 https://tr.burnabyhighstar.com:443/announce
 
 https://tracker.7471.top:443/announce
@@ -45,6 +49,8 @@ https://tracker.kuroy.me:443/announce
 https://tracker.nekomi.cn:443/announce
 
 https://tracker.qingwapt.org:443/announce
+
+https://tracker.vectahosting.eu:443/announce
 
 https://tracker.yume-hatsuyuki.moe:443/announce
 
@@ -108,8 +114,6 @@ udp://tracker.corpscorp.online:80/announce
 
 udp://tracker.dler.com:6969/announce
 
-udp://tracker.dler.org:6969/announce
-
 udp://tracker.ducks.party:1984/announce
 
 udp://tracker.evergarden.uk:1914/announce
@@ -133,8 +137,6 @@ udp://tracker.peerfect.org:6969/announce
 udp://tracker.qu.ax:6969/announce
 
 udp://tracker.skyts.net:6969/announce
-
-udp://tracker.t-rb.org:6969/announce
 
 udp://tracker.torrent.eu.org:451/announce
 

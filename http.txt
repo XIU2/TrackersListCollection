@@ -100,8 +100,6 @@ https://tracker.qingwapt.org:443/announce
 
 https://tracker.vectahosting.eu:443/announce
 
-https://tracker.yume-hatsuyuki.moe:443/announce
-
 https://tracker.zhuqiy.com:443/announce
 
 https://tracker1.520.jp:443/announce
