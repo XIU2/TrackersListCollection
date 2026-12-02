@@ -26,6 +26,8 @@ http://tr.nyacat.pw:80/announce
 
 http://tracker.23794.top:6969/announce
 
+http://tracker.bittor.pw:1337/announce
+
 http://tracker.dhitechnical.com:6969/announce
 
 http://tracker.dler.com:6969/announce
@@ -33,6 +35,8 @@ http://tracker.dler.com:6969/announce
 http://tracker.dler.org:6969/announce
 
 http://tracker.edkj.club:6969/announce
+
+http://tracker.internetwarriors.net:1337/announce
 
 http://tracker.mywaifu.best:6969/announce
 
@@ -74,8 +78,6 @@ https://t1.hloli.org:443/announce
 
 https://tr.abiir.top:443/announce
 
-https://tr.burnabyhighstar.com:443/announce
-
 https://tr.nyacat.pw:443/announce
 
 https://track3r.site:443/announce
@@ -99,6 +101,8 @@ https://tracker.pmman.tech:443/announce
 https://tracker.qingwapt.org:443/announce
 
 https://tracker.vectahosting.eu:443/announce
+
+https://tracker.yume-hatsuyuki.moe:443/announce
 
 https://tracker.zhuqiy.com:443/announce
 
