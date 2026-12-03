@@ -36,6 +36,10 @@ https://t.213891.xyz:443/announce
 
 https://tr.abiir.top:443/announce
 
+https://tr.abir.ga:443/announce
+
+https://tr.burnabyhighstar.com:443/announce
+
 https://tracker.7471.top:443/announce
 
 https://tracker.augrains.com:443/announce
@@ -64,8 +68,6 @@ udp://discover.curiousfacts.blog:6969/announce
 
 udp://evan.im:6969/announce
 
-udp://exodus.desync.com:6969/announce
-
 udp://explodie.org:6969/announce
 
 udp://kolankoalastree.newtrackon.co.nz:1337/announce
@@ -92,7 +94,13 @@ udp://p4p.arenabg.com:1337/announce
 
 udp://retracker.hotplug.ru:2710/announce
 
+udp://retracker01-msk-virt.corbina.net:80/announce
+
 udp://stairs.lat:6969/announce
+
+udp://t1.itrus.su:1212/announce
+
+udp://t2.itrus.su:1212/announce
 
 udp://torrent.tracker.durukanbal.com:6969/announce
 
@@ -120,8 +128,6 @@ udp://tracker.gmi.gd:6969/announce
 
 udp://tracker.ilibr.org:6969/announce
 
-udp://tracker.ixuexi.click:6969/announce
-
 udp://tracker.nyaa.net:6969/announce
 
 udp://tracker.nyaa.vc:6969/announce
@@ -138,7 +144,7 @@ udp://tracker.qu.ax:6969/announce
 
 udp://tracker.skyts.net:6969/announce
 
-udp://tracker.t-rb.org:6969/announce
+udp://tracker.theoks.net:6969/announce
 
 udp://tracker.torrent.eu.org:451/announce
 
