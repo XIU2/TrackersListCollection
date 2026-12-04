@@ -24,8 +24,6 @@ udp://exodus.desync.com:6969/announce
 
 udp://explodie.org:6969/announce
 
-udp://hidden.torrentonline.cc:42069/announce
-
 udp://ipv4announce.sktorrent.eu:6969/announce
 
 udp://ipv6.govt.hu:6969/announce
@@ -110,8 +108,6 @@ udp://tracker.farted.net:6969/announce
 
 udp://tracker.filemail.com:6969/announce
 
-udp://tracker.flatuslifir.is:6969/announce
-
 udp://tracker.fnix.net:6969/announce
 
 udp://tracker.gmi.gd:6969/announce
@@ -142,6 +138,8 @@ udp://tracker.skynetcloud.site:6969/announce
 
 udp://tracker.skyts.net:6969/announce
 
+udp://tracker.startwork.cv:1337/announce
+
 udp://tracker.t-rb.org:6969/announce
 
 udp://tracker.theoks.net:6969/announce
@@ -169,4 +167,6 @@ udp://tracker3.itzmx.com:6961/announce
 udp://tracker4.itzmx.com:2710/announce
 
 udp://v2.iperson.xyz:6969/announce
+
+udp://whybother.torrentonline.cc:42069/announce
 
