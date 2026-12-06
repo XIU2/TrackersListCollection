@@ -34,6 +34,8 @@ https://t.213891.xyz:443/announce
 
 https://tr.abiir.top:443/announce
 
+https://tr.abir.ga:443/announce
+
 https://tr.burnabyhighstar.com:443/announce
 
 https://tracker.7471.top:443/announce
@@ -56,8 +58,6 @@ https://tracker1.520.jp:443/announce
 
 udp://admin.52ywp.com:6969/announce
 
-udp://anime-tracker.aruku.kro.kr:8081/announce
-
 udp://announce.augrains.com:6969/announce
 
 udp://bittorrent-tracker.e-n-c-r-y-p-t.net:1337/announce
@@ -65,8 +65,6 @@ udp://bittorrent-tracker.e-n-c-r-y-p-t.net:1337/announce
 udp://discover.curiousfacts.blog:6969/announce
 
 udp://evan.im:6969/announce
-
-udp://exodus.desync.com:6969/announce
 
 udp://explodie.org:6969/announce
 
@@ -112,6 +110,8 @@ udp://tracker.alt.cx:6969/announce
 
 udp://tracker.bittor.pw:1337/announce
 
+udp://tracker.bunk.im:6969/announce
+
 udp://tracker.cn.nyaa.net:6969/announce
 
 udp://tracker.corpscorp.online:80/announce
@@ -121,6 +121,8 @@ udp://tracker.dler.com:6969/announce
 udp://tracker.ducks.party:1984/announce
 
 udp://tracker.evergarden.uk:1914/announce
+
+udp://tracker.gmi.gd:6969/announce
 
 udp://tracker.ilibr.org:6969/announce
 
@@ -143,8 +145,6 @@ udp://tracker.skyts.net:6969/announce
 udp://tracker.startwork.cv:1337/announce
 
 udp://tracker.t-rb.org:6969/announce
-
-udp://tracker.theoks.net:6969/announce
 
 udp://tracker.torrent.eu.org:451/announce
 

@@ -18,6 +18,8 @@ http://opentracker.lain.moscow:6969/announce
 
 http://retracker01-msk-virt.corbina.net:80/announce
 
+http://static.nyap2p.com:8080/announce
+
 http://t.overflow.biz:6969/announce
 
 http://torrentsmd.com:8080/announce
@@ -25,6 +27,8 @@ http://torrentsmd.com:8080/announce
 http://tr.nyacat.pw:80/announce
 
 http://tracker.23794.top:6969/announce
+
+http://tracker.bittor.pw:1337/announce
 
 http://tracker.dhitechnical.com:6969/announce
 
@@ -72,6 +76,8 @@ https://t1.hloli.org:443/announce
 
 https://tr.abiir.top:443/announce
 
+https://tr.abir.ga:443/announce
+
 https://tr.burnabyhighstar.com:443/announce
 
 https://tr.nyacat.pw:443/announce
@@ -85,6 +91,8 @@ https://tracker.aburaya.live:443/announce
 https://tracker.augrains.com:443/announce
 
 https://tracker.foreverpirates.co:443/announce
+
+https://tracker.gcrenwp.top:443/announce
 
 https://tracker.jdx3.org:443/announce
 
@@ -103,6 +111,8 @@ https://tracker.yume-hatsuyuki.moe:443/announce
 https://tracker.zhuqiy.com:443/announce
 
 https://tracker1.520.jp:443/announce
+
+https://tycho.sytes.net:443/announce
 
 udp://52.58.128.163:6969/announce
 
@@ -178,8 +188,6 @@ udp://t2.itrus.su:1212/announce
 
 udp://torrent.tracker.durukanbal.com:6969/announce
 
-udp://tr3.ysagin.top:2715/announce
-
 udp://tr4ck3r.duckdns.org:6969/announce
 
 udp://tracker-udp.gbitt.info:80/announce
@@ -212,9 +220,9 @@ udp://tracker.evergarden.uk:1914/announce
 
 udp://tracker.farted.net:6969/announce
 
-udp://tracker.filemail.com:6969/announce
+udp://tracker.fastpeer.top:6969/announce
 
-udp://tracker.flatuslifir.is:6969/announce
+udp://tracker.filemail.com:6969/announce
 
 udp://tracker.fnix.net:6969/announce
 
@@ -249,8 +257,6 @@ udp://tracker.skyts.net:6969/announce
 udp://tracker.startwork.cv:1337/announce
 
 udp://tracker.t-rb.org:6969/announce
-
-udp://tracker.theoks.net:6969/announce
 
 udp://tracker.torrent.eu.org:451/announce
 
