@@ -16,8 +16,6 @@ http://open.tracker.cl:1337/announce
 
 http://opentracker.lain.moscow:6969/announce
 
-http://retracker01-msk-virt.corbina.net:80/announce
-
 http://static.nyap2p.com:8080/announce
 
 http://t.overflow.biz:6969/announce
@@ -74,8 +72,6 @@ https://t1.hloli.org:443/announce
 
 https://tr.abiir.top:443/announce
 
-https://tr.abir.ga:443/announce
-
 https://tr.burnabyhighstar.com:443/announce
 
 https://tr.nyacat.pw:443/announce
@@ -105,8 +101,6 @@ https://tracker.qingwapt.org:443/announce
 https://tracker.vectahosting.eu:443/announce
 
 https://tracker.yume-hatsuyuki.moe:443/announce
-
-https://tracker.zhuqiy.com:443/announce
 
 https://tracker1.520.jp:443/announce
 
