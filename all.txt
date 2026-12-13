@@ -14,8 +14,6 @@ http://nyaa.tracker.wf:7777/announce
 
 http://open.tracker.cl:1337/announce
 
-http://opentracker.lain.moscow:6969/announce
-
 http://retracker01-msk-virt.corbina.net:80/announce
 
 http://static.nyap2p.com:8080/announce
@@ -27,8 +25,6 @@ http://torrentsmd.com:8080/announce
 http://tr.nyacat.pw:80/announce
 
 http://tracker.23794.top:6969/announce
-
-http://tracker.bittor.pw:1337/announce
 
 http://tracker.dhitechnical.com:6969/announce
 
@@ -77,6 +73,8 @@ https://t.213891.xyz:443/announce
 https://t1.hloli.org:443/announce
 
 https://tr.abiir.top:443/announce
+
+https://tr.abir.ga:443/announce
 
 https://tr.burnabyhighstar.com:443/announce
 
@@ -138,8 +136,6 @@ udp://exodus.desync.com:6969/announce
 
 udp://explodie.org:6969/announce
 
-udp://hidden.torrentonline.cc:42069/announce
-
 udp://ipv4announce.sktorrent.eu:6969/announce
 
 udp://kolankoalastree.newtrackon.co.nz:1337/announce
@@ -161,10 +157,6 @@ udp://open.tracker.cl:1337/announce
 udp://open.tracker.ink:6969/announce
 
 udp://opentor.org:2710/announce
-
-udp://opentracker.lain.moscow:6969/announce
-
-udp://opentracker2.lain.moscow:6969/announce
 
 udp://p4p.arenabg.com:1337/announce
 
@@ -220,6 +212,8 @@ udp://tracker.fastpeer.top:6969/announce
 
 udp://tracker.filemail.com:6969/announce
 
+udp://tracker.flatuslifir.is:6969/announce
+
 udp://tracker.fnix.net:6969/announce
 
 udp://tracker.gmi.gd:6969/announce
@@ -251,8 +245,6 @@ udp://tracker.skyts.net:6969/announce
 udp://tracker.startwork.cv:1337/announce
 
 udp://tracker.t-rb.org:6969/announce
-
-udp://tracker.theoks.net:6969/announce
 
 udp://tracker.torrent.eu.org:451/announce
 
