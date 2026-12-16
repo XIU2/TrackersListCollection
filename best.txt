@@ -6,6 +6,8 @@ http://bt2.archive.org:6969/announce
 
 http://nyaa.tracker.wf:7777/announce
 
+http://static.nyap2p.com:8080/announce
+
 http://torrentsmd.com:8080/announce
 
 http://tracker.23794.top:6969/announce
@@ -14,15 +16,11 @@ http://tracker.dhitechnical.com:6969/announce
 
 http://tracker.dler.com:6969/announce
 
-http://tracker.dler.org:6969/announce
-
 http://tracker.internetwarriors.net:1337/announce
 
 http://tracker.mywaifu.best:6969/announce
 
 http://tracker.renfei.net:8080/announce
-
-http://www.all4nothin.net:80/announce.php
 
 http://www.wareztorrent.com:80/announce
 
@@ -34,9 +32,9 @@ https://1337.abcvg.info:443/announce
 
 https://t.213891.xyz:443/announce
 
-https://tr.abiir.top:443/announce
+https://t1.hloli.org:443/announce
 
-https://tr.abir.ga:443/announce
+https://tr.abiir.top:443/announce
 
 https://track3r.site:443/announce
 
@@ -69,8 +67,6 @@ udp://bittorrent-tracker.e-n-c-r-y-p-t.net:1337/announce
 udp://discover.curiousfacts.blog:6969/announce
 
 udp://evan.im:6969/announce
-
-udp://exodus.desync.com:6969/announce
 
 udp://explodie.org:6969/announce
 
@@ -125,6 +121,8 @@ udp://tracker.cn.nyaa.net:6969/announce
 udp://tracker.corpscorp.online:80/announce
 
 udp://tracker.dler.com:6969/announce
+
+udp://tracker.dler.org:6969/announce
 
 udp://tracker.ducks.party:1984/announce
 
