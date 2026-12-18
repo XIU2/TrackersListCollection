@@ -20,8 +20,6 @@ http://retracker01-msk-virt.corbina.net:80/announce
 
 http://static.nyap2p.com:8080/announce
 
-http://t.overflow.biz:6969/announce
-
 http://torrentsmd.com:8080/announce
 
 http://tr.nyacat.pw:80/announce
@@ -48,6 +46,8 @@ http://tracker.qu.ax:6969/announce
 
 http://tracker.renfei.net:8080/announce
 
+http://tracker.xn--djrq4gl4hvoi.top:80/announce
+
 http://tracker.zhuqiy.dgj055.icu:80/announce
 
 http://tracker1.itzmx.com:8080/announce
@@ -63,6 +63,8 @@ https://004430.xyz:443/announce
 https://1.tracker.eu.org:443/announce
 
 https://1337.abcvg.info:443/announce
+
+https://edgev.duckdns.org:443/announce
 
 https://ht.therarbg.to:443/announce
 
@@ -95,8 +97,6 @@ https://tracker.gcrenwp.top:443/announce
 https://tracker.jdx3.org:443/announce
 
 https://tracker.kuroy.me:443/announce
-
-https://tracker.linvk.com:443/announce
 
 https://tracker.nekomi.cn:443/announce
 
