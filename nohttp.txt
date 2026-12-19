@@ -8,6 +8,8 @@ udp://[2a04:ac00:1:3dd8::1:2710]:2710/announce
 
 udp://admin.52ywp.com:6969/announce
 
+udp://anime-tracker.aruku.kro.kr:8081/announce
+
 udp://announce.augrains.com:6969/announce
 
 udp://archive.torrentonline.cc:42069/announce
@@ -21,8 +23,6 @@ udp://evan.im:6969/announce
 udp://exodus.desync.com:6969/announce
 
 udp://explodie.org:6969/announce
-
-udp://hidden.torrentonline.cc:42069/announce
 
 udp://ipv4announce.sktorrent.eu:6969/announce
 
@@ -74,8 +74,6 @@ udp://torrent.tracker.durukanbal.com:6969/announce
 
 udp://tr.btube3.com:2010/announce
 
-udp://tr3.ysagin.top:2715/announce
-
 udp://tr4ck3r.duckdns.org:6969/announce
 
 udp://tracker-udp.gbitt.info:80/announce
@@ -107,8 +105,6 @@ udp://tracker.evergarden.uk:1914/announce
 udp://tracker.fastpeer.top:6969/announce
 
 udp://tracker.filemail.com:6969/announce
-
-udp://tracker.flatuslifir.is:6969/announce
 
 udp://tracker.fnix.net:6969/announce
 
@@ -167,10 +163,6 @@ udp://tracker2.itzmx.com:6961/announce
 udp://tracker3.itzmx.com:6961/announce
 
 udp://tracker4.itzmx.com:2710/announce
-
-udp://udp.tracker.linvk.com:6969/announce
-
-udp://v2.iperson.xyz:6969/announce
 
 udp://whybother.torrentonline.cc:42069/announce
 
