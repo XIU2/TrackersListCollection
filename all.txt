@@ -64,8 +64,6 @@ https://1.tracker.eu.org:443/announce
 
 https://1337.abcvg.info:443/announce
 
-https://edgev.duckdns.org:443/announce
-
 https://ht.therarbg.to:443/announce
 
 https://open.ftorrent.com:443/announce
@@ -124,8 +122,6 @@ udp://anime-tracker.aruku.kro.kr:8081/announce
 
 udp://announce.augrains.com:6969/announce
 
-udp://archive.torrentonline.cc:42069/announce
-
 udp://bittorrent-tracker.e-n-c-r-y-p-t.net:1337/announce
 
 udp://discover.curiousfacts.blog:6969/announce
@@ -135,6 +131,8 @@ udp://evan.im:6969/announce
 udp://exodus.desync.com:6969/announce
 
 udp://explodie.org:6969/announce
+
+udp://hidden.torrentonline.cc:42069/announce
 
 udp://ipv4announce.sktorrent.eu:6969/announce
 
@@ -184,15 +182,13 @@ udp://t2.itrus.su:1212/announce
 
 udp://torrent.tracker.durukanbal.com:6969/announce
 
-udp://tr.btube3.com:2010/announce
+udp://tr3.ysagin.top:2715/announce
 
 udp://tr4ck3r.duckdns.org:6969/announce
 
 udp://tracker-udp.gbitt.info:80/announce
 
 udp://tracker.004430.xyz:1337/announce
-
-udp://tracker.23794.top:6969/announce
 
 udp://tracker.bittor.pw:1337/announce
 
@@ -218,11 +214,15 @@ udp://tracker.fastpeer.top:6969/announce
 
 udp://tracker.filemail.com:6969/announce
 
+udp://tracker.flatuslifir.is:6969/announce
+
 udp://tracker.fnix.net:6969/announce
 
 udp://tracker.gmi.gd:6969/announce
 
 udp://tracker.ilibr.org:6969/announce
+
+udp://tracker.iperson.xyz:6969/announce
 
 udp://tracker.ixuexi.click:6969/announce
 
