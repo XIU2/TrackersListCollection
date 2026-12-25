@@ -24,6 +24,8 @@ udp://exodus.desync.com:6969/announce
 
 udp://explodie.org:6969/announce
 
+udp://hidden.torrentonline.cc:42069/announce
+
 udp://ipv4announce.sktorrent.eu:6969/announce
 
 udp://kolankoalastree.newtrackon.co.nz:1337/announce
@@ -104,8 +106,6 @@ udp://tracker.fastpeer.top:6969/announce
 
 udp://tracker.filemail.com:6969/announce
 
-udp://tracker.flatuslifir.is:6969/announce
-
 udp://tracker.fnix.net:6969/announce
 
 udp://tracker.gmi.gd:6969/announce
@@ -113,6 +113,8 @@ udp://tracker.gmi.gd:6969/announce
 udp://tracker.ilibr.org:6969/announce
 
 udp://tracker.ixuexi.click:6969/announce
+
+udp://tracker.kagami.blog:810/announce
 
 udp://tracker.nyaa.net:6969/announce
 
@@ -165,4 +167,6 @@ udp://tracker3.itzmx.com:6961/announce
 udp://tracker4.itzmx.com:2710/announce
 
 udp://whybother.torrentonline.cc:42069/announce
+
+udp://www.2600.com:6969/announce
 

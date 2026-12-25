@@ -20,6 +20,8 @@ http://tracker.internetwarriors.net:1337/announce
 
 http://tracker.mywaifu.best:6969/announce
 
+http://tracker.qu.ax:6969/announce
+
 http://tracker.renfei.net:8080/announce
 
 http://www.wareztorrent.com:80/announce
@@ -31,6 +33,10 @@ https://1337.abcvg.info:443/announce
 https://t.213891.xyz:443/announce
 
 https://tr.abiir.top:443/announce
+
+https://tr.abir.ga:443/announce
+
+https://track3r.site:443/announce
 
 https://tracker.7471.top:443/announce
 
@@ -61,8 +67,6 @@ udp://bittorrent-tracker.e-n-c-r-y-p-t.net:1337/announce
 udp://discover.curiousfacts.blog:6969/announce
 
 udp://evan.im:6969/announce
-
-udp://exodus.desync.com:6969/announce
 
 udp://explodie.org:6969/announce
 
@@ -139,6 +143,8 @@ udp://tracker.nyaa.net:6969/announce
 udp://tracker.nyaa.vc:6969/announce
 
 udp://tracker.okade.pro:1337/announce
+
+udp://tracker.openface.co:6969/announce
 
 udp://tracker.opentrackr.com:6969/announce
 
