@@ -16,11 +16,7 @@ http://tracker.dhitechnical.com:6969/announce
 
 http://tracker.dler.com:6969/announce
 
-http://tracker.internetwarriors.net:1337/announce
-
 http://tracker.mywaifu.best:6969/announce
-
-http://tracker.qu.ax:6969/announce
 
 http://tracker.renfei.net:8080/announce
 
@@ -36,11 +32,7 @@ https://tr.abiir.top:443/announce
 
 https://tr.abir.ga:443/announce
 
-https://track3r.site:443/announce
-
 https://tracker.7471.top:443/announce
-
-https://tracker.aburaya.live:443/announce
 
 https://tracker.augrains.com:443/announce
 
@@ -68,6 +60,8 @@ udp://discover.curiousfacts.blog:6969/announce
 
 udp://evan.im:6969/announce
 
+udp://exodus.desync.com:6969/announce
+
 udp://explodie.org:6969/announce
 
 udp://kolankoalastree.newtrackon.co.nz:1337/announce
@@ -93,6 +87,8 @@ udp://opentor.org:2710/announce
 udp://p4p.arenabg.com:1337/announce
 
 udp://retracker.hotplug.ru:2710/announce
+
+udp://retracker01-msk-virt.corbina.net:80/announce
 
 udp://seedpeer.net:6969/announce
 
