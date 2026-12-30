@@ -14,11 +14,15 @@ http://tracker.23794.top:6969/announce
 
 http://tracker.dler.com:6969/announce
 
+http://tracker.dler.org:6969/announce
+
 http://tracker.internetwarriors.net:1337/announce
 
 http://tracker.mywaifu.best:6969/announce
 
 http://tracker.renfei.net:8080/announce
+
+http://tracker2.dler.org:80/announce
 
 http://www.wareztorrent.com:80/announce
 
@@ -31,8 +35,6 @@ https://t.213891.xyz:443/announce
 https://t1.hloli.org:443/announce
 
 https://tr.abiir.top:443/announce
-
-https://tr.abir.ga:443/announce
 
 https://track3r.site:443/announce
 
@@ -106,6 +108,8 @@ udp://t1.itrus.su:1212/announce
 
 udp://t2.itrus.su:1212/announce
 
+udp://tr.btube3.com:2010/announce
+
 udp://tr4ck3r.duckdns.org:6969/announce
 
 udp://tracker-udp.gbitt.info:80/announce
@@ -119,8 +123,6 @@ udp://tracker.cn.nyaa.net:6969/announce
 udp://tracker.corpscorp.online:80/announce
 
 udp://tracker.dler.com:6969/announce
-
-udp://tracker.dler.org:6969/announce
 
 udp://tracker.ducks.party:1984/announce
 
@@ -171,8 +173,6 @@ udp://tracker.tryhackx.org:6969/announce
 udp://tracker.wildkat.net:6969/announce
 
 udp://tracker.willy.pro:6969/announce
-
-udp://tracker2.dler.org:80/announce
 
 wss://tracker.openwebtorrent.com:443/announce
 
