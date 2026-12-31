@@ -30,6 +30,8 @@ http://tracker.23794.top:6969/announce
 
 http://tracker.2550505.my:80/announce
 
+http://tracker.bittor.pw:1337/announce
+
 http://tracker.dler.com:6969/announce
 
 http://tracker.dler.org:6969/announce
@@ -83,6 +85,8 @@ https://track3r.site:443/announce
 https://tracker.7471.top:443/announce
 
 https://tracker.aburaya.live:443/announce
+
+https://tracker.enitin.xyz:443/announce
 
 https://tracker.foreverpirates.co:443/announce
 
@@ -178,8 +182,6 @@ udp://t1.torrentstream.org:2710/announce
 
 udp://t2.itrus.su:1212/announce
 
-udp://tr.btube3.com:2010/announce
-
 udp://tr3.ysagin.top:2715/announce
 
 udp://tr4ck3r.duckdns.org:6969/announce
@@ -218,8 +220,6 @@ udp://tracker.gmi.gd:6969/announce
 
 udp://tracker.ilibr.org:6969/announce
 
-udp://tracker.iperson.xyz:6969/announce
-
 udp://tracker.ixuexi.click:6969/announce
 
 udp://tracker.kagami.blog:810/announce
@@ -247,6 +247,8 @@ udp://tracker.skynetcloud.site:6969/announce
 udp://tracker.skyts.net:6969/announce
 
 udp://tracker.startwork.cv:1337/announce
+
+udp://tracker.swarm.vrma.dev:6969/announce
 
 udp://tracker.t-rb.org:6969/announce
 

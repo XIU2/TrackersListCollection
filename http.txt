@@ -30,6 +30,8 @@ http://tracker.23794.top:6969/announce
 
 http://tracker.2550505.my:80/announce
 
+http://tracker.bittor.pw:1337/announce
+
 http://tracker.dler.com:6969/announce
 
 http://tracker.dler.org:6969/announce
@@ -83,6 +85,8 @@ https://track3r.site:443/announce
 https://tracker.7471.top:443/announce
 
 https://tracker.aburaya.live:443/announce
+
+https://tracker.enitin.xyz:443/announce
 
 https://tracker.foreverpirates.co:443/announce
 
