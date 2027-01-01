@@ -10,6 +10,8 @@ http://bt1.archive.org:6969/announce
 
 http://bt2.archive.org:6969/announce
 
+http://freepbx-saltocasa.ddns.net:19000/announce
+
 http://nyaa.tracker.wf:7777/announce
 
 http://open.tracker.cl:1337/announce
@@ -85,6 +87,8 @@ https://track3r.site:443/announce
 https://tracker.7471.top:443/announce
 
 https://tracker.aburaya.live:443/announce
+
+https://tracker.augrains.com:443/announce
 
 https://tracker.enitin.xyz:443/announce
 
