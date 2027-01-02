@@ -292,3 +292,5 @@ udp://whybother.torrentonline.cc:42069/announce
 
 wss://tracker.openwebtorrent.com:443/announce
 
+wss://webtorrent.opentrackr.com:443/announce
+
