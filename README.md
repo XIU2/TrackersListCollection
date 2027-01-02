@@ -28,15 +28,15 @@ _You can judge whether there is a problem with the BT configuration and network 
 
 ****
 
-### Updated: 2027-01-01
+### Updated: 2027-01-02
 
 - **BEST Tracker list:** (87 trackers)  
  _**https://cf.trackerslist.com/best.txt**_  
-- **ALL Tracker list:** (145 trackers)  
+- **ALL Tracker list:** (147 trackers)  
  _**https://cf.trackerslist.com/all.txt**_  
 - **HTTP(S) Tracker list:** (58 trackers)  
  _**https://cf.trackerslist.com/http.txt**_  
-- **No HTTP Tracker list:** (86 trackers)  
+- **No HTTP Tracker list:** (88 trackers)  
  _**https://cf.trackerslist.com/nohttp.txt**_  
 
 <details>
